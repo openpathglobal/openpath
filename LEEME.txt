@@ -1,0 +1,21 @@
+OPENPATH — primera versión gratuita (prototipo)
+
+CONTENIDO
+- index.html: web independiente y adaptable a móvil/ordenador.
+- Buscador de recursos de empleo, becas y formación.
+- Filtros por categoría y región.
+- Calculadora de presupuesto de mudanza.
+- Lista de comprobación para planificar una mudanza internacional.
+- Enlaces a portales de referencia.
+- Formulario de newsletter de demostración (NO almacena ni envía correos).
+
+CÓMO PROBAR
+1. Descarga y descomprime el ZIP.
+2. Abre index.html en Chrome, Firefox, Edge o Safari.
+3. No necesita instalación ni servidor para probar las funciones locales.
+
+IMPORTANTE
+Es un prototipo local, todavía no está publicado en internet.
+El nombre OPENPATH es provisional y no se ha verificado la disponibilidad de marca o dominio.
+El buscador contiene enlaces a portales de referencia, no una base de ofertas individuales verificadas en tiempo real.
+Antes de publicar: conectar un servicio real de newsletter, añadir política de privacidad/cookies según corresponda, verificar enlaces y contenido, y elegir alojamiento gratuito.
